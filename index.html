@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>BienesRaicesAyala</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+
+<header class="hero"></header>
+
+
+<section class="seccion">
+    <h2>Casas y Depas de Venta</h2>
+
+    <div class="catalogo">
+
+        <!-- CASA 1 -->
+        <div class="card" onclick="abrirModal(
+            'Casa Moderna',
+            '$3,200,000',
+            ['IMAGENES/CASA1.jpg','IMAGENES/CASA1_2.jpg','IMAGENES/CASA1_3.jpg']
+        )">
+            <img src="IMAGENES/CASA1.jpg">
+            <div class="info">
+                <h3>Casa Moderna</h3>
+                <p class="precio">$3,200,000</p>
+                <button>Ver Propiedad</button>
+            </div>
+        </div>
+
+        <!-- CASA 2 -->
+        <div class="card" onclick="abrirModal(
+            'Casa Moderna',
+            '$3,200,000',
+            ['IMAGENES/CASA2.jpg','IMAGENES/CASA1_2.jpg','IMAGENES/CASA1_3.jpg']
+        )">
+            <img src="IMAGENES/CASA2.jpg">
+            <div class="info">
+                <h3>Casa Moderna</h3>
+                <p class="precio">$3,200,000</p>
+                <button>Ver Propiedad</button>
+            </div>
+        </div>
+
+        <!-- CASA 3 -->
+        <div class="card" onclick="abrirModal(
+            'Casa Moderna',
+            '$3,200,000',
+            ['IMAGENES/CASA1.jpg','IMAGENES/CASA1_2.jpg','IMAGENES/CASA1_3.jpg']
+        )">
+            <img src="IMAGENES/CASA1.jpg">
+            <div class="info">
+                <h3>Casa Moderna</h3>
+                <p class="precio">$3,200,000</p>
+                <button>Ver Propiedad</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal()">✖</span>
+        <h2 id="modalTitulo"></h2>
+
+        <div class="carrusel">
+            <button onclick="anterior()">❮</button>
+            <img id="modalImg">
+            <button onclick="siguiente()">❯</button>
+        </div>
+
+        <p id="modalPrecio"></p>
+        <p>Descripción completa de la propiedad, servicios, ubicación y contacto.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

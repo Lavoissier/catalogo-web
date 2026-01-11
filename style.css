@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background: #000;
+}
+
+h2 {
+    margin-left: 20px;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Responsive para celular */
+@media (max-width: 900px) {
+    .catalogo {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+
+.card {
+    background: #1c1c1c;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.info {
+    padding: 15px;
+}
+
+.precio {
+    color: #00ff66;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #f39c12;
+    border: none;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+}
+
+.modal-contenido {
+    background: #1c1c1c;
+    width: 90%;
+    max-width: 500px;
+    margin: 80px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.modal-contenido img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.cerrar {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+}
+.hero {
+    background: url("IMAGENES/HEADER.jpg") center/cover no-repeat;
+    height: 300px;
+    position: relative;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.65);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.carrusel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.carrusel img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.carrusel button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+.hero {
+    width: 100%;
+    height: 420px;
+
+    background-image: url("IMAGENES/PORTADA.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 260px;
+        background-position: center top;
+    }
+}
+@media (max-width: 600px) {
+    .modal-contenido {
+        width: 95%;
+        margin-top: 40px;
+    }
+
+    .carrusel img {
+        max-height: 200px;
+    }
+}
+@media (max-width: 600px) {
+    button {
+        font-size: 16px;
+        padding: 14px;
+    }
+}
